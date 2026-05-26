@@ -1,0 +1,162 @@
+*{
+    margin: 0px;
+    padding: 0px;
+    box-sizing: border-box;
+}
+body {
+    background-color: rgb(255, 180, 81);
+}
+.BLOGS {
+    padding: 15px;
+    text-align: center;
+}
+.blogimg {
+    padding: 25px;
+    margin: auto;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    width: 700px;
+}
+.descripcion {
+        text-align: center;
+        color: beige;
+        display: flex;
+        justify-content: center;
+        padding: 20px;
+        width: 100%;
+}
+.text-blog {
+    max-width: 800px;       
+    text-align: left;        
+    color: beige;          
+    font-family: sans-serif; 
+    
+}
+.Inicio {
+    width: 100%;
+    height: 100vh;
+    background-image: linear-gradient(rgba(0,0,0,0.5), rgba(0,0,0,0.5)), url(img/portada.jpg);
+    background-size: cover;
+    background-position: center;
+    position:relative ;
+}
+.portada img {
+    width: 50px;
+    height: auto;
+    margin: auto;
+    display: flex;
+    justify-content: left;
+    align-items: auto;
+    border-radius: 50%;
+}
+.portada h3 {
+        text-align: center;
+        margin: auto;
+        color: beige;
+}
+h1{
+  font-family: "Bebas Neue", sans-serif;
+  font-weight: 400;
+  font-style: normal;
+  font-size: 5rem;
+  margin-bottom: 10px;
+}
+#contenedor {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    
+    width: 80%;
+    text-align: center;
+    color: white;
+}
+.menu ul{
+    list-style-type: none;
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+    margin-top: 20px;
+}
+.menu ul li a{
+    text-decoration: none;
+    color: white;
+    font-family: sans-serif;
+}
+.menu ul li a:hover{
+    color:gray;
+    transition: 0.3s;
+}
+.redes{
+    display: flex;
+    justify-content: center;
+    gap: 15px;
+    margin-top: 15px;
+    font-size: 1.5em;
+}
+/* --- ESTILOS DE GALERÍA: BLANCO Y NEGRO --- */
+
+.GALERIA-CONTAINER {
+    padding: 15px;
+    text-align: center;
+}
+
+.grid-galeria {
+    display: grid;
+    /* Esto crea 3 columnas automáticas que se ajustan al tamaño de la pantalla */
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+    gap: 20px;
+    padding: 40px;
+    max-width: 1200px;
+    margin: auto;
+}
+
+/* Base: Imagen en blanco y negro con transición suave */
+.img-item img {
+    width: 100%;
+    height: 300px;
+    object-fit: cover; /* Esto evita que la imagen se estire o deforme */
+    border-radius: 8px;
+    box-shadow: 0 4px 8px rgba(0,0,0,0.2);
+    filter: grayscale(100%); /* Efecto blanco y negro aplicado a todas */
+    transition: filter 0.5s ease, transform 0.5s ease;
+}
+
+/* Hover: Recupera color y hace un efecto zoom (Transform) */
+.img-item img:hover {
+    filter: grayscale(0%);
+    transform: scale(1.05); /* Aumenta un 5% el tamaño al pasar el mouse */
+}
+/* --- ESTILOS DE VIDEOS --- */
+
+.video-container {
+    display: flex;
+    flex-direction: column; /* Apila los videos uno debajo del otro */
+    align-items: center;    /* Centra los videos */
+    gap: 40px;              /* Espacio entre cada video */
+    padding: 40px 20px;
+}
+
+.video-item {
+    max-width: 800px;
+    width: 100%;
+    text-align: center;
+    color: beige;
+    font-family: sans-serif;
+}
+
+/* Hace que el video sea responsive y tenga bordes redondeados */
+.video-item iframe {
+    width: 100%;
+    height: 450px;
+    border-radius: 10px;
+    box-shadow: 0 6px 12px rgba(0,0,0,0.3);
+    margin-bottom: 15px;
+}
+
+/* Ajuste del texto descriptivo */
+.video-item p {
+    line-height: 1.6;
+    padding: 0 10px;
+}
